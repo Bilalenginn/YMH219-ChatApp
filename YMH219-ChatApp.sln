@@ -5,6 +5,8 @@ VisualStudioVersion = 17.11.35327.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatServer", "ChatServer\ChatServer.csproj", "{992D4EE7-BC64-4583-866F-B5A180BD2852}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatClient", "ChatClient\ChatClient.csproj", "{A0B2FBB4-7B0D-4428-B98C-B5B6B1840CFA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{992D4EE7-BC64-4583-866F-B5A180BD2852}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{992D4EE7-BC64-4583-866F-B5A180BD2852}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{992D4EE7-BC64-4583-866F-B5A180BD2852}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0B2FBB4-7B0D-4428-B98C-B5B6B1840CFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0B2FBB4-7B0D-4428-B98C-B5B6B1840CFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0B2FBB4-7B0D-4428-B98C-B5B6B1840CFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0B2FBB4-7B0D-4428-B98C-B5B6B1840CFA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
